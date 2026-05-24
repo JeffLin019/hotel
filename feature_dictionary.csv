@@ -1,0 +1,33 @@
+﻿feature,description
+hotel,飯店類型：City Hotel 或 Resort Hotel。
+is_canceled,目標變數；1=訂單取消，0=已入住/完成 Check-Out。
+lead_time,從訂房日到入住日的天數，越長通常取消風險越高。
+arrival_date_year,入住年份。
+arrival_date_month,入住月份。
+arrival_date_week_number,入住週別。
+arrival_date_day_of_month,入住當月日期。
+stays_in_weekend_nights,週末住宿晚數。
+stays_in_week_nights,平日住宿晚數。
+adults,成人旅客數。
+children,兒童旅客數。
+babies,嬰兒旅客數。
+meal,餐食方案，如 BB、HB、FB、SC。
+country,旅客國籍/來源國。
+market_segment,市場區隔，例如 Direct、Corporate、Online TA。
+distribution_channel,訂房通路，例如 Direct、TA/TO、Corporate。
+is_repeated_guest,是否為回訪顧客。
+previous_cancellations,過去取消訂房次數。
+previous_bookings_not_canceled,過去未取消訂房次數。
+reserved_room_type,原始預訂房型。
+assigned_room_type,實際分配房型。
+booking_changes,訂房修改次數。
+deposit_type,訂金類型。
+agent,旅行社/代理商 ID。缺失代表沒有代理商或未記錄。
+company,公司 ID。缺失代表非公司訂房或未記錄。
+days_in_waiting_list,等待名單天數。
+customer_type,顧客類型，例如 Transient、Contract。
+adr,平均每日房價 Average Daily Rate。0.00 或負值在商業情境下常需檢查。
+required_car_parking_spaces,需求停車位數。
+total_of_special_requests,特殊需求數量。
+reservation_status,最終訂單狀態。此欄會洩漏目標，因此建模時移除。
+reservation_status_date,最終狀態日期。此欄會洩漏目標，因此建模時移除。

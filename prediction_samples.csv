@@ -1,0 +1,21 @@
+﻿hotel,lead_time,arrival_date_year,arrival_date_month,market_segment,deposit_type,customer_type,adr,total_guests,total_nights,actual,predicted,cancel_probability
+City Hotel,3,2016,July,Direct,No Deposit,Transient,205.33,4.0,3,Stayed,Canceled,1.0
+City Hotel,0,2017,February,Direct,No Deposit,Transient,100.3,2.0,4,Stayed,Canceled,1.0
+City Hotel,49,2016,February,Online TA,No Deposit,Transient,84.45,2.0,4,Stayed,Canceled,1.0
+City Hotel,47,2015,December,Online TA,No Deposit,Transient,81.0,1.0,1,Stayed,Stayed,0.0
+City Hotel,142,2016,August,Direct,No Deposit,Transient,133.0,2.0,7,Stayed,Canceled,1.0
+City Hotel,75,2015,December,Direct,No Deposit,Transient,113.81,3.0,7,Stayed,Canceled,1.0
+Resort Hotel,97,2015,November,Online TA,No Deposit,Transient,32.4,2.0,21,Canceled,Canceled,1.0
+City Hotel,177,2016,May,Offline TA/TO,Non Refund,Transient,121.0,2.0,2,Canceled,Canceled,1.0
+City Hotel,15,2016,December,Direct,No Deposit,Transient,88.0,1.0,1,Stayed,Canceled,1.0
+City Hotel,68,2017,March,Online TA,No Deposit,Transient,98.94,3.0,6,Canceled,Canceled,1.0
+City Hotel,64,2016,September,Offline TA/TO,No Deposit,Transient,92.48,1.0,5,Stayed,Canceled,1.0
+Resort Hotel,69,2015,September,Offline TA/TO,No Deposit,Transient,97.5,2.0,3,Stayed,Stayed,0.0
+City Hotel,426,2016,September,Groups,Non Refund,Transient,62.0,2.0,2,Canceled,Canceled,1.0
+City Hotel,67,2017,February,Groups,Non Refund,Transient,80.0,2.0,2,Canceled,Canceled,1.0
+City Hotel,99,2015,August,Online TA,No Deposit,Transient,76.5,2.0,7,Canceled,Canceled,1.0
+City Hotel,64,2016,October,Online TA,No Deposit,Transient,132.3,2.0,3,Stayed,Canceled,1.0
+City Hotel,8,2015,September,Offline TA/TO,No Deposit,Transient,54.75,2.0,4,Stayed,Canceled,1.0
+City Hotel,34,2015,December,Offline TA/TO,Non Refund,Transient,90.0,1.0,2,Canceled,Canceled,1.0
+City Hotel,325,2017,August,Online TA,No Deposit,Transient,129.18,2.0,4,Stayed,Canceled,1.0
+Resort Hotel,1,2016,December,Online TA,No Deposit,Transient,48.0,2.0,1,Stayed,Canceled,1.0

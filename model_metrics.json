@@ -1,0 +1,12 @@
+{
+  "rows_after_cleaning": 119210,
+  "removed_no_guest_rows": 180,
+  "adr_replaced_count": 1812,
+  "train_rows": 95368,
+  "test_rows": 23842,
+  "accuracy": 0.46460028521097224,
+  "precision_canceled": 0.40792868871686605,
+  "recall_canceled": 0.9835972850678733,
+  "f1_canceled": 0.5766871165644172,
+  "roc_auc": 0.5731123142856971
+}
